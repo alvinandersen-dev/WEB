@@ -1,7 +1,7 @@
 # Prototype for now atleast.
 
 def show_instructions():
-    go = "go [direction(north, south, east, west)]"
+    go = "go [direction(example: north, south, east, west)]"
     get = "get [item]"
     print("Commands:")
     print(f"To move write '{go}'")
