@@ -1,3 +1,5 @@
+# Prototype for now atleast.
+
 def show_instructions():
     go = "go [direction(north, south, east, west)]"
     get = "get [item]"
